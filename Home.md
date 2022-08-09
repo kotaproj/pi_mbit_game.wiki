@@ -32,6 +32,11 @@ Welcome to the pi_mbit_game wiki!
 - ゲーム作り2
   - microbitと連動
 
-※pyxelはビルドが必要なため、各自のインストールではなく、
+## メモ
+
+- microbitとラズパイの接続はok
+- 64bit os - rasppiでpyxel動作ok
+  - ![2022-08-09-20-31-36](https://user-images.githubusercontent.com/59393206/183637250-91c37a3b-2e4f-4147-8ac0-a05ded335457.png)
+  - ※pyxelはビルドが必要なため、各自のインストールではなく、
 　マイクロSDカードを提供する形で進めることが望ましい
   64bitでできることは確認済み
